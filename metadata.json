@@ -1,0 +1,5 @@
+{
+  "name": "IndiEcon Sim: AI Economic Projector",
+  "description": "An advanced AI-powered simulator for India's economy. Input news or scenarios to project GDP, Inflation, and Market trends 6 months into the future.",
+  "requestFramePermissions": []
+}
